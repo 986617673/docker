@@ -1,0 +1,59 @@
+# ===================== Docker相关 =====================
+# 忽略Docker镜像打包文件（超大tar包，网盘分发）
+*.tar
+*.tar.gz
+*.tar.bz2
+# 忽略Docker构建缓存（可选，本地调试用）
+.dockerignore
+# 忽略Docker Compose临时文件
+*.yml.bak
+docker-compose.override.yml
+
+# ===================== Python相关 =====================
+# 忽略Python字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+# 忽略Python缓存文件
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+# 忽略虚拟环境
+venv/
+env/
+ENV/
+# 忽略Windows依赖包（容器内用在线安装，无需版本管理）
+packages/
+
+# ===================== 系统/编辑器相关 =====================
+# 忽略Windows系统文件
+Thumbs.db
+Desktop.ini
+# 忽略Mac系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+# 忽略VS Code配置文件
+.vscode/
+.idea/
+# 忽略日志文件
+*.log
+logs/
+# 忽略临时文件
+*.tmp
+*.temp
